@@ -1,0 +1,14 @@
+.git
+.env
+secretkeys.py
+__pycache__
+*.py[cod]
+.ipynb_checkpoints
+.venv
+venv
+data
+models
+*.pkl
+*.pdf
+*.zip
+*.ipynb
