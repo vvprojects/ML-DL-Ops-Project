@@ -24,14 +24,14 @@
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-pip install jupyter ipykernel  # только если запускаете ноутбуки
+pip install jupyter ipykernel 
 ```
 
-Задайте credentials в окружении (не добавляйте реальные значения в Git):
+Задайте credentials в окружении:
 
 ```bash
-export AWS_ACCESS_KEY_ID='…'
-export AWS_SECRET_ACCESS_KEY='…'
+export AWS_ACCESS_KEY_ID=''
+export AWS_SECRET_ACCESS_KEY=''
 export S3_BUCKET='mlops26-course-bucket'
 export S3_KEY='prepared/listings.csv'
 export S3_ENDPOINT_URL='https://storage.yandexcloud.net'
