@@ -12,3 +12,8 @@ models
 *.pdf
 *.zip
 *.ipynb
+
+mlruns/
+mlartifacts/
+mlflow.db*
+.env.*

@@ -1,1 +1,14 @@
 secretkeys.py
+
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+mlartifacts/
+mlflow.db*
+models/
+data/
+*.pkl
+.DS_Store

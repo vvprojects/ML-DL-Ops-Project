@@ -65,7 +65,7 @@ docker compose down -v
 Пример запроса: отправьте признаки одной или нескольких строк 
 все исходные признаки, кроме target `price` и исключённых `listing_id`/`snapshot_date`, ожидаются в запросе
 
-Сделать это можно в поднятом сваггере `GET http://localhost:8000/predict`.
+Сделать это можно в поднятом сваггере `http://localhost:8000/docs → POST /predict`.
 
 
 {"instances":
