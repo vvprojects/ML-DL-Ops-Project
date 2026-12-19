@@ -1,0 +1,4 @@
+-r requirements.txt
+mlflow-skinny==2.22.5
+ipykernel>=6
+jupyterlab>=4,<5
