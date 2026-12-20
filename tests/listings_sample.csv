@@ -1,0 +1,12 @@
+listing_id,snapshot_date,latitude,longitude,accommodates,bathrooms,bedrooms,beds,minimum_nights,neighbourhood_cleansed,property_type,room_type,price
+101,2026-09-17,51.53,-0.14,2,1,1,1,2,Camden,Entire rental unit,Entire home/apt,190
+101,2026-03-15,51.53,-0.14,2,1,1,1,2,Camden,Entire rental unit,Entire home/apt,120
+102,2026-03-15,51.50,-0.13,4,2,2,2,3,Westminster,Entire rental unit,Entire home/apt,250
+103,2026-03-15,51.55,-0.05,8,2,4,6,1,Hackney,Entire home,Entire home/apt,380
+104,2026-03-15,51.54,-0.15,1,1,1,,2,Camden,Private room in home,Private room,75
+101,2026-06-16,51.53,-0.14,2,1,1,1,2,Camden,Entire rental unit,Entire home/apt,160
+105,2026-06-16,51.48,0.01,2,1,1,1,3,Greenwich,Entire rental unit,Entire home/apt,130
+106,2026-06-16,51.51,-0.12,2,1,1,2,1,Westminster,Private room in home,Private room,100
+105,2026-09-17,51.48,0.01,2,1,1,1,3,Greenwich,Entire rental unit,Entire home/apt,170
+107,2026-09-17,51.56,-0.27,2,1,1,,1,Brent,Private room in home,Private room,95
+108,2026-09-17,51.52,-0.15,8,,4,8,3,Camden,Entire home,Entire home/apt,420
