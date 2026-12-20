@@ -112,3 +112,12 @@ pytest
 - `tests/conftest.py` задаёт общие фикстуры с маленькой таблицей и обученным Pipeline.
 - `tests/test_pipeline.py` проверяет преобразования, прогнозы и сохранение модели.
 - `tests/test_api.py` проверяет ответы POST /predict для корректного и ошибочных запросов.
+
+## CI
+
+Workflow `.github/workflows/tests.yml` запускает pytest при push и pull_request на Python 3.12.2
+проверил схему из pdf лекции через brew install actionlint
+
+actionlint .github/workflows/tests.yml
+
+получил пустой output => всё корректно
